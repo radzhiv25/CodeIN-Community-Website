@@ -9,9 +9,9 @@
   "types": "vanilla-tilt.d.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "npm run build:lib && cp ./README.md ./lib",
-    "build:lib": "cross-env NODE_ENV=production babel-node ./build.js",
-    "build:babel": "cross-env NODE_ENV=production babel src -d lib",
+    "build": "node init && npm run build:lib && cp ./README.md ./lib",
+    "build:lib": "node init && cross-env NODE_ENV=production babel-node ./build.js",
+    "build:babel": "node init && cross-env NODE_ENV=production babel src -d lib",
     "deploy": "npm run build && gh-pages demo",
     "release:patch": "release patch",
     "release:minor": "release minor",
@@ -55,7 +55,7 @@
     "smooth",
     "tilt.js"
   ],
-  "author": "Sergiu Șandor <micku7zu@gmail.com>",
+  "author": "Sergiu \u0218andor <micku7zu@gmail.com>",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/micku7zu/vanilla-tilt.js/issues"
